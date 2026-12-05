@@ -478,7 +478,7 @@
             <i class="fas fa-folder-open text-secondary"></i> Архив по месяцам
         </h3>
         <div class="space-y-2 text-sm" id="archiveFilters">
-            {{ $pages := .Site.RegularPages }}
+            {{ $pages := where .Site.RegularPages "Section" "news" }}
             {{ $months := dict "January" "Январь" "February" "Февраль" "March" "Март" "April" "Апрель" "May" "Май" "June" "Июнь" "July" "Июль" "August" "Август" "September" "Сентябрь" "October" "Октябрь" "November" "Ноябрь" "December" "Декабрь" }}
             
             {{ $years := $pages.GroupByDate "2006" }}
