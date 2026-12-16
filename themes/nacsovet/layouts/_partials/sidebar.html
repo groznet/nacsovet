@@ -575,7 +575,7 @@
                     <input type="radio" name="category" value="all" checked class="accent-primary w-4 h-4 flex-shrink-0" />
                     <span class="text-gray-700 group-hover:text-primary transition">Все новости</span>
                     <span class="ml-auto text-xs text-gray-400 bg-gray-100 px-2 py-0.5 rounded-full">
-                        {{ len .Site.RegularPages }}
+                        {{ len (where .Site.RegularPages "Section" "news") }}
                     </span>
                 </label>
                 
