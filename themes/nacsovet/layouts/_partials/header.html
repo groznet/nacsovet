@@ -24,7 +24,7 @@
     }
 </style>
 <!-- Top Bar -->
-<div class="bg-primary text-white text-xs py-2 border-b border-white/10">
+<div data-topbar class="bg-primary text-white text-xs py-2 border-b border-white/10">
     <div class="container mx-auto px-5 lg:px-8 flex flex-col sm:flex-row justify-between items-center gap-2">
         <!-- Левая часть: актуальные документы (автоматически из content/documents) -->
         {{ $docs := partialCached "documents-current.html" . }}
@@ -49,7 +49,7 @@
         </div>
 
         <!-- Правая часть: Контакты и Соцсети -->
-        <div class="flex items-center space-x-4 flex-wrap justify-center sm:shrink-0">
+        <div data-topbar-contacts class="flex items-center space-x-4 flex-wrap justify-center sm:shrink-0">
             <!-- Телефон -->
             <a href="tel:+79287805607" class="hover:text-accent transition-colors flex items-center space-x-1">
                 <i class="fas fa-phone-alt text-[10px]"></i>
